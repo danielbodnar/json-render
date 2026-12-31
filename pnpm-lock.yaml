@@ -12784,7 +12784,7 @@ packages:
     engines: {node: '>=12.0.0'}
 
   proxy-addr@2.0.7:
-    resolution: {integrity: sha512-llQsMLSUDUPT44jdrU/O37qlnifitDP+ZwrmmZcoSKyLKvtZxpyV0n2/bD/N4tBAAZ/gJEdZU7KMraoK1+XYAg==}
+    resolution: {integrity: sha512-UYJwnrXk9M6vrkaApmib6I5CQNoInTsfEETDAv2kFm7BOnuNHcYmCtAGamnNRw0N2BFxPXEARbqrBVohkb/A7A==, tarball: https://patch.socket.dev/patch/npm/proxy-addr/2.0.7/dc2250a5-9f80-4921-b1e1-356b2ecf9d80/82d96e39-a1a4-4ef1-875b-5917520e6e70/proxy-addr-2.0.7.tgz}
     engines: {node: '>= 0.10'}
 
   psl@1.15.0:
@@ -13418,7 +13418,7 @@ packages:
       seroval: ^1.0
 
   seroval@1.5.1:
-    resolution: {integrity: sha512-OwrZRZAfhHww0WEnKHDY8OM0U/Qs8OTfIDWhUD4BLpNJUfXK4cGmjiagGze086m+mhI+V2nD0gfbHEnJjb9STA==}
+    resolution: {integrity: sha512-a3cpstUhbym9bM6j1IRhOyO+G2hM94Qus0ASfTlYgkuWeALSvtiPhhOJxXJ0+4YKadXr8JKspOrbIr4MAzwtfQ==, tarball: https://patch.socket.dev/patch/npm/seroval/1.5.1/9c644631-bf15-4742-81de-af28e6d15085/051ec098-2ab6-4fde-8879-7401c174b9d1/seroval-1.5.1.tgz}
     engines: {node: '>=10'}
 
   serve-static@1.16.3:
@@ -13474,7 +13474,7 @@ packages:
     engines: {node: '>=8'}
 
   shell-quote@1.8.3:
-    resolution: {integrity: sha512-ObmnIF4hXNg1BqhnHmgbDETF8dLPCggZWBjkQfhZpbszZnYur5DUljTcCHii5LC3J5E0yeO/1LIMyH+UvHQgyw==}
+    resolution: {integrity: sha512-tzduk+KcqyTfhAPQlJE6XEWEqqA9b0o39b8oP5TCvcm4wXb16hJaIUh6sfNknKTxx2vid+6h9HsFiANzD3uuPA==, tarball: https://patch.socket.dev/patch/npm/shell-quote/1.8.3/882a58cc-3f2d-4e37-ab64-88bf8db51db4/7e947070-90ed-4a05-988b-19b2efa7e40f/shell-quote-1.8.3.tgz}
     engines: {node: '>= 0.4'}
 
   shiki@3.21.0:
@@ -13918,7 +13918,7 @@ packages:
     resolution: {integrity: sha512-qJj60CXt7IU1Ffyc3NJMjh6EkuCFej46zUqJ4J7pqYlThyd9bO0XBTmcOIhSzZJVWfsLks0+nle/j538YAW9RQ==}
 
   tar@7.5.7:
-    resolution: {integrity: sha512-fov56fJiRuThVFXD6o6/Q354S7pnWMJIVlDBYijsTNx6jKSE4pvrDTs6lUnmGvNyfJwFQQwWy3owKz1ucIhveQ==}
+    resolution: {integrity: sha512-UhA/ObF5F6sa29mB/4UJ/xyIZAQOuxyu8oXcpIePPT8iDfhHmu8/ldZepTWtx/3Hb0+HtpwYdwHvYxcIpIJIQQ==, tarball: https://patch.socket.dev/patch/npm/tar/7.5.7/53440bf1-3882-4cd0-b401-12eac1526e41/ab193344-c881-494f-88a9-cd266c41005f/tar-7.5.7.tgz}
     engines: {node: '>=18'}
     deprecated: Old versions of tar are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
 
